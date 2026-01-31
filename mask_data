@@ -1,0 +1,29 @@
+#########Yolo V5#############
+##Jupyter notebook code
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="O0X91A9k6yiw9NrO6DoL")
+project = rf.workspace("ainerd").project("mask_detection-xpndu")
+dataset = project.version(1).download("yolov5")
+
+##Terminal code
+curl -L "https://app.roboflow.com/ds/7ivHrAQebl?key=nqTwAq2wLc" > roboflow.zip; unzip roboflow.zip; rm roboflow.zip
+
+##Raw URL
+https://app.roboflow.com/ds/7ivHrAQebl?key=nqTwAq2wLc
+
+###########YOLO DARKNET################
+#Jupyter
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="O0X91A9k6yiw9NrO6DoL")
+project = rf.workspace("ainerd").project("mask_detection-xpndu")
+dataset = project.version(1).download("darknet")
+
+##Terminal
+curl -L "https://app.roboflow.com/ds/eUV81CFmlt?key=sPv0iUqCXD" > roboflow.zip; unzip roboflow.zip; rm roboflow.zip
+
+##Raw URL
+https://app.roboflow.com/ds/eUV81CFmlt?key=sPv0iUqCXD

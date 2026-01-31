@@ -1,0 +1,9 @@
+#Participant name
+font = Great Vibes
+font_size = 70
+
+#Course Name
+
+font = Poppins
+font_size = 20
+
